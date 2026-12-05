@@ -62,3 +62,19 @@ Plus the audit checklist and the report template.
 ---
 
 Related, free: [repo-xray-lite](https://github.com/AlexEnabled/repo-xray-lite) · [sample reports for requests, flask and express](https://github.com/AlexEnabled/repo-xray-samples)
+
+---
+
+## More measured work
+
+Everything here comes out of the same habit: measure it, then say what the measurement does
+*not* support.
+
+- **[Which Claude Code token fixes actually save money](https://alexenabled.github.io/claude-code-token-costs/token-savings-measured.html)** —
+  fifteen configurations measured one change at a time. `--allowedTools ""` saves exactly zero
+  tokens, the narrowing form makes your prompt 1,563 tokens *bigger*, and model choice beat every
+  trim by 23x.
+- **[The "wasted tokens" number everyone quotes is about 16x too high](https://alexenabled.github.io/claude-code-token-costs/)** —
+  34,434 real requests, and why pricing removable tokens at the input rate overstates so badly.
+- **[Your headless Claude Code evals are probably not reading CLAUDE.md](https://alexenabled.github.io/claude-code-token-costs/headless-claude-md.html)** —
+  a rule obeyed 3/3 one way and 0/3 the other.
